@@ -1,9 +1,9 @@
 {
   "product": "MelodyBox",
   "channel": "win-x64",
-  "version": "1.2.26",
-  "file": "http://127.0.0.1:8123/MelodyBox-Setup-1.2.25.exe",
-  "size": 73274368,
-  "sha256": "F0F4B5FE7BEAB68D7F4843172F489E48C954A2A3FEC430FF9CA3B51F85A6910E",
-  "notes": "【测试】验证公网清单 + HTTP 下载 + 校验 + 静默安装全链路。"
+  "version": "1.2.27",
+  "file": "http://127.0.0.1:8123/MelodyBox-Setup-1.2.26.exe",
+  "size": 73275392,
+  "sha256": "2CC06957DAE69E847D5AA1BF44B06697C65C480B8DC015698631A99909171638",
+  "notes": "【联调临时】走本机 HTTP 验证下载与安装，验证完立即改回真实版本。"
 }
