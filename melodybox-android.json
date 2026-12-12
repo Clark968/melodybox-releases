@@ -1,0 +1,10 @@
+{
+  "product": "MelodyBox",
+  "channel": "android",
+  "version": "1.1.20",
+  "apkName": "MelodyBox-1.1.20.apk",
+  "apk": "https://github.com/Clark968/melodybox-releases/releases/download/v1.1.20/MelodyBox-1.1.20.apk",
+  "size": 138296,
+  "sha256": "4512B52E0ED1FD801E151AC9C83B6D0E24A422F7B0D9582B1FD640E7E1C50763",
+  "notes": "新增「设置 → 版本更新」：点一下即可检查并安装新版本。"
+}
