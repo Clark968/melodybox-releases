@@ -1,0 +1,10 @@
+{
+  "product": "MelodyBox",
+  "channel": "pad",
+  "version": "1.0.12",
+  "apkName": "MelodyBox-Pad-1.0.12.apk",
+  "apk": "https://github.com/Clark968/melodybox-releases/releases/download/v1.0.12/MelodyBox-Pad-1.0.12.apk",
+  "size": 139728,
+  "sha256": "6050C95F70B6AC719209E787C25E10B4AE6A6C970BFEFDD789C258927B6260D8",
+  "notes": "新增「设置 → 版本更新」：点一下即可检查并安装新版本。"
+}
