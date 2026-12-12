@@ -1,9 +1,9 @@
 {
   "product": "MelodyBox",
   "channel": "win-x64",
-  "version": "1.2.28",
-  "file": "https://github.com/Clark968/melodybox-releases/releases/download/v1.2.28/MelodyBox-Setup-1.2.28.exe",
-  "size": 73275392,
-  "sha256": "CEBB83F909DF66B0A2F1CF6720EC1FD95BAA836B515136253A7AA0739756C935",
-  "notes": "新增「更新」按钮：一键检查并安装新版本。清单走 GitHub 公开仓库，任何电脑、任何网络都能升级。"
+  "version": "1.2.30",
+  "file": "https://github.com/Clark968/melodybox-releases/releases/download/v1.2.30/MelodyBox-Setup-1.2.30.exe",
+  "size": 73275904,
+  "sha256": "526A6DB1F08D593984F24442343D65F51858BEE99AF34BF50E3B463AB697D8F0",
+  "notes": "新增「更新」按钮：一键检查并安装新版本，任何电脑、任何网络都能升级。"
 }
